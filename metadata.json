@@ -1,0 +1,6 @@
+{
+  "name": "Blade Ball 3D",
+  "description": "Sunlit 3D tactical blade parry arena with a floating sky-island lobby, procedural PBR arenas, WebRTC online party rooms, swords armory, and active abilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
